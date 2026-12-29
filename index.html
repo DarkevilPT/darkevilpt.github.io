@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handhelds dedicados à instalação de LineageOS em aparelhos AYN · DarkevilPT — Comunidade</title>
+  <meta name="description" content="Comunidade de exemplo sobre handhelds AYN com LineageOS.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230088cc'/%3E%3Cpath d='M9 13h6M12 10v6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='12' r='2' fill='white'/%3E%3Ccircle cx='24' cy='19' r='2' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>try { var t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <button class="icone" id="menu-btn" type="button" aria-label="Abrir categorias" aria-expanded="false">☰</button>
+      <a class="marca" href="index.html">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0088cc"/><path d="M9 13h6M12 10v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="12" r="2" fill="#fff"/><circle cx="24" cy="19" r="2" fill="#fff"/></svg>
+        <span>DarkevilPT<span class="extenso"> — Comunidade</span></span>
+      </a>
+      <nav class="topnav" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#categorias">Categorias</a>
+        <a href="index.html#sobre">Sobre</a>
+      </nav>
+      <form class="procura" role="search" action="index.html" method="get">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" name="q" type="search" placeholder="Procurar tópicos…" aria-label="Procurar tópicos">
+      </form>
+      <button class="icone" id="tema-btn" type="button" aria-label="Alternar tema claro/escuro" title="Tema claro/escuro"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" style="fill:currentColor"/></svg></button>
+    </div>
+  </header>
+
+  <div class="wrap home">
+
+    <!-- ===== BARRA LATERAL: categorias ===== -->
+    <nav class="lateral cartao" id="categorias" aria-label="Categorias">
+      <h2>Categorias</h2>
+      <ul>
+        <li><button type="button" data-filtro="" aria-pressed="true"><span class="quadrado"></span> Todas</button></li>
+        <li><button type="button" data-filtro="handhelds" aria-pressed="false"><span class="quadrado c-handhelds"></span> Handhelds</button></li>
+        <li><button type="button" data-filtro="lineage" aria-pressed="false"><span class="quadrado c-lineage"></span> LineageOS</button></li>
+        <li><button type="button" data-filtro="duvidas" aria-pressed="false"><span class="quadrado c-duvidas"></span> Dúvidas</button></li>
+        <li><button type="button" data-filtro="geral" aria-pressed="false"><span class="quadrado c-geral"></span> Geral</button></li>
+      </ul>
+      <h2>Ligações úteis</h2>
+      <ul>
+        <li><a href="https://wiki.lineageos.org/devices/#ayn">Wiki LineageOS (AYN)</a></li>
+        <li><a href="https://download.lineageos.org/">Transferências oficiais</a></li>
+        <li><a href="https://github.com/DarkevilPT">O meu GitHub</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- ===== BOAS-VINDAS: edita aqui ===== -->
+      <section class="boas-vindas cartao">
+        <h1>Handhelds dedicados à instalação de LineageOS em aparelhos AYN</h1>
+        <p>A minha página pessoal sobre consolas portáteis AYN com LineageOS. Começa pelo tópico fixado 👇</p>
+      </section>
+
+      <div class="nota">
+        <strong>Exemplo:</strong> os tópicos, utilizadores, respostas e contagens são fictícios e servem para mostrar o formato.
+      </div>
+
+      <div class="filtros" aria-hidden="true">
+        <span class="ativo">Recentes</span><span>Novos</span><span>Não lidos</span><span>Top</span>
+      </div>
+
+      <div class="cartao">
+        <table class="topicos">
+          <thead>
+            <tr><th>Tópico</th><th class="col-cat">Categoria</th><th class="num">Respostas</th><th class="num">Vistas</th><th class="num">Atividade</th></tr>
+          </thead>
+          <tbody id="lista-topicos">
+
+            <!-- ===== TÓPICO FIXADO (tem página própria) ===== -->
+            <tr data-cat="handhelds">
+              <td class="principal">
+                📌 <a class="titulo" href="t/lineageos-ayn/index.html">Handhelds dedicados à instalação de LineageOS em aparelhos AYN</a>
+                <div class="resumo">Que aparelhos AYN têm LineageOS oficial, o que envolve instalar e o que confirmar antes.</div>
+                <span class="cat c-handhelds cat-movel">Handhelds</span> <span class="tag">ayn</span> <span class="tag">lineageos</span> <span class="tag">guia</span>
+              </td>
+              <td class="col-cat"><span class="cat c-handhelds">Handhelds</span></td>
+              <td class="num" data-label="Respostas">5</td>
+              <td class="num" data-label="Vistas">248</td>
+              <td class="num" data-label="Atividade">2 h</td>
+            </tr>
+
+            <!-- ===== TÓPICOS DE EXEMPLO (copia um <tr> para acrescentar outro) ===== -->
+            <tr data-cat="duvidas">
+              <td class="principal">
+                <span class="titulo" title="Tópico de exemplo, ainda sem página">AYN Thor: como tirar partido do segundo ecrã?</span>
+                <div class="resumo">Exemplo — à espera de quem queira escrever o texto.</div>
+                <span class="cat c-duvidas cat-movel">Dúvidas</span> <span class="tag">thor</span> <span class="tag">exemplo</span>
+              </td>
+              <td class="col-cat"><span class="cat c-duvidas">Dúvidas</span></td>
+              <td class="num" data-label="Respostas">3</td>
+              <td class="num" data-label="Vistas">97</td>
+              <td class="num" data-label="Atividade">5 h</td>
+            </tr>
+            <tr data-cat="lineage">
+              <td class="principal">
+                <span class="titulo" title="Tópico de exemplo, ainda sem página">Cópias de segurança dos saves antes de instalar</span>
+                <div class="resumo">Exemplo — o que copiar para o PC antes de formatar o aparelho.</div>
+                <span class="cat c-lineage cat-movel">LineageOS</span> <span class="tag">backups</span> <span class="tag">exemplo</span>
+              </td>
+              <td class="col-cat"><span class="cat c-lineage">LineageOS</span></td>
+              <td class="num" data-label="Respostas">8</td>
+              <td class="num" data-label="Vistas">164</td>
+              <td class="num" data-label="Atividade">1 d</td>
+            </tr>
+            <tr data-cat="lineage">
+              <td class="principal">
+                <span class="titulo" title="Tópico de exemplo, ainda sem página">Google Apps ou microG num handheld?</span>
+                <div class="resumo">Exemplo — prós e contras de cada opção.</div>
+                <span class="cat c-lineage cat-movel">LineageOS</span> <span class="tag">gapps</span> <span class="tag">microg</span> <span class="tag">exemplo</span>
+              </td>
+              <td class="col-cat"><span class="cat c-lineage">LineageOS</span></td>
+              <td class="num" data-label="Respostas">12</td>
+              <td class="num" data-label="Vistas">301</td>
+              <td class="num" data-label="Atividade">2 d</td>
+            </tr>
+            <tr data-cat="geral">
+              <td class="principal">
+                <span class="titulo" title="Tópico de exemplo, ainda sem página">Apresenta-te: que handheld usas? 🎮</span>
+                <div class="resumo">Exemplo — tópico de boas-vindas da comunidade.</div>
+                <span class="cat c-geral cat-movel">Geral</span> <span class="tag">exemplo</span>
+              </td>
+              <td class="col-cat"><span class="cat c-geral">Geral</span></td>
+              <td class="num" data-label="Respostas">6</td>
+              <td class="num" data-label="Vistas">112</td>
+              <td class="num" data-label="Atividade">4 d</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="sem-resultados" id="sem-resultados" hidden>Nenhum tópico encontrado.</div>
+      </div>
+
+      <!-- ===== SOBRE: edita aqui ===== -->
+      <section class="boas-vindas cartao" id="sobre" style="margin-top:16px">
+        <h2 style="margin-top:0">Sobre esta página</h2>
+        <p>Um site estático (HTML, CSS e um pouco de JavaScript) com o aspeto de um fórum Discourse. Não há contas, servidor nem base de dados: para mudar o conteúdo, edita os ficheiros.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="rodape">
+    Página de exemplo, estática e sem rastreadores. Não é afiliada à AYN nem ao projeto LineageOS.<br>
+    ✏️ Edita aqui: o texto está diretamente no HTML — vê o <code>README.md</code>.
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

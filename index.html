@@ -186,32 +186,6 @@ fastboot flash vendor_boot vendor_boot.img</code></pre>
         <p><a href="https://wiki.lineageos.org/devices/#ayn">AYN consoles on the wiki</a> · <a href="https://download.lineageos.org/">Downloads</a> · <a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Update</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Device integrity</a></p>
         <p>Happy flashing! 🚀🎮</p>
 
-        <!-- ================= BONUS: BLOOD ================= -->
-        <h2>🩸 Bonus: the guide in Blood</h2>
-        <p><a href="https://blood-lang.org/">Blood</a> is a young, early pre-alpha systems language with typed effects and no garbage collector. Just for fun, here is an illustrative snippet in its syntax — syntax only, not tested. 🧪</p>
-        <pre><code>namespace ayn.guide
-
-pub struct Console { name: str, codename: str, stock_android: u64 = 13 }
-
-pub fn Console.url(c: Console) -> str {
-    "https://wiki.lineageos.org/devices/${c.codename}/install/"
-}
-
-pub fn supported() -> [Console; 2] {
-    [
-        Console { name: "Odin 2", codename: "odin2" },
-        Console { name: "Odin 3", codename: "odin3", stock_android: 15 },
-    ]
-}
-
-pub fn count() -> u64 {
-    let consoles = supported()
-    let total = 0
-    for c in consoles { total += 1 }
-    total
-}</code></pre>
-        <p class="nota">📖 Docs: <a href="https://blood-lang.org/">blood-lang.org</a> · <a href="https://github.com/anomalyco/blood">github.com/anomalyco/blood</a>. Not related to the guide — just a curiosity. 🩸</p>
-
       </div>
       <!-- =============================================================
            END of guide (keep the closing </div> above)

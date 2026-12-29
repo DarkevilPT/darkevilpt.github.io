@@ -8,7 +8,8 @@ Não há nada para compilar nem instalar. Guardas uma alteração no ramo `main`
 | --- | --- |
 | `index.html` | A página inteira: título e texto do guia |
 | `assets/style.css` | Cores e aspeto |
-| `assets/app.js` | Botões «Copiar» e «Copiar ligação» |
+| `assets/app.js` | Barra de idiomas, botões «Copiar» e «Copiar ligação» |
+| `assets/hero.jpg`, `assets/preparar.jpg` | Imagens do guia |
 | `.nojekyll` | Diz ao GitHub Pages para servir os ficheiros tal como estão |
 
 ## Editar o texto
@@ -24,6 +25,10 @@ Não há nada para compilar nem instalar. Guardas uma alteração no ramo `main`
 
 Só a tua conta (e quem convidares como colaborador) pode gravar no repositório. A ligação «Editar no GitHub» no rodapé é visível para todos, mas os outros só conseguem propor alterações num *fork*, que tu aceitas ou não.
 
+## Idiomas
+
+A barra por cima do título tem 27 bandeiras (países da UE). Cada botão usa o tradutor do Google para mostrar a página nessa língua; o português está sempre escrito no `index.html`. Para mudar as línguas, edita a lista de `<button data-lang="…">` no início do `index.html`.
+
 ## Como o guia está organizado
 
 Cada secção começa com um comentário como `<!-- ===== AVISOS ===== -->`. Os comentários não aparecem na página.
@@ -37,10 +42,12 @@ Cada secção começa com um comentário como `<!-- ===== AVISOS ===== -->`. Os 
 | Ligação | `<a href="https://…">texto</a>` |
 | Lista numerada / com pontos | `<ol><li>…</li></ol>` / `<ul><li>…</li></ul>` |
 | Comando | `<pre><code>adb devices</code></pre>` |
+| Imagem | `<img src="assets/foto.jpg" alt="descrição">` |
 | Citação / aviso amarelo | `<blockquote>…</blockquote>` / `<blockquote class="aviso">…</blockquote>` |
 | Caixa que abre e fecha | `<details><summary>Pergunta</summary><p>Resposta</p></details>` |
 | Etiqueta «verificar» | `<span class="verificar">verificar</span>` |
-| Imagem | `<p><img src="assets/foto.jpg" alt="descrição" style="max-width:100%"></p>` |
+
+**Consolas:** as fichas em `<p class="chips">` levam à página de cada aparelho no wiki do LineageOS. Para generalizar, substitui o nome por «consola AYN».
 
 **Acrescentar uma secção:** escolhe o sítio entre duas secções e cola:
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guia: instalar LineageOS em handhelds AYN · DarkevilPT</title>
-  <meta name="description" content="Guia em português para instalar o LineageOS nos handhelds AYN: Odin, Odin 2, Thor e Odin 3.">
+  <title>Guia: instalar LineageOS em consolas AYN · DarkevilPT</title>
+  <meta name="description" id="descricao" content="Guia em português para instalar o LineageOS numa consola AYN.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230088cc'/%3E%3Cpath d='M9 13h6M12 10v6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='12' r='2' fill='white'/%3E%3Ccircle cx='24' cy='19' r='2' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -17,18 +17,51 @@
   </div>
 </header>
 
+<div id="google_translate_element" hidden></div>
+
 <main class="pagina">
+
+  <!-- =============================================================
+       BARRA DE LÍNGUAS (27 países da UE). Cada botão muda o texto da página.
+       ============================================================= -->
+  <nav class="idiomas" aria-label="Idiomas / Languages">
+    <button type="button" data-lang="pt" lang="pt" aria-pressed="true">🇵🇹 Português</button>
+    <button type="button" data-lang="es" lang="es">🇪🇸 Español</button>
+    <button type="button" data-lang="fr" lang="fr">🇫🇷 Français</button>
+    <button type="button" data-lang="de" lang="de">🇩🇪 Deutsch</button>
+    <button type="button" data-lang="it" lang="it">🇮🇹 Italiano</button>
+    <button type="button" data-lang="nl" lang="nl">🇳🇱 Nederlands</button>
+    <button type="button" data-lang="en" lang="en">🇮🇪 English</button>
+    <button type="button" data-lang="bg" lang="bg">🇧🇬 Български</button>
+    <button type="button" data-lang="cs" lang="cs">🇨🇿 Čeština</button>
+    <button type="button" data-lang="da" lang="da">🇩🇰 Dansk</button>
+    <button type="button" data-lang="et" lang="et">🇪🇪 Eesti</button>
+    <button type="button" data-lang="el" lang="el">🇬🇷 Ελληνικά</button>
+    <button type="button" data-lang="hr" lang="hr">🇭🇷 Hrvatski</button>
+    <button type="button" data-lang="ga" lang="ga">🇮🇪 Gaeilge</button>
+    <button type="button" data-lang="lv" lang="lv">🇱🇻 Latviešu</button>
+    <button type="button" data-lang="lt" lang="lt">🇱🇹 Lietuvių</button>
+    <button type="button" data-lang="lb" lang="lb">🇱🇺 Lëtzebuergesch</button>
+    <button type="button" data-lang="hu" lang="hu">🇭🇺 Magyar</button>
+    <button type="button" data-lang="mt" lang="mt">🇲🇹 Malti</button>
+    <button type="button" data-lang="pl" lang="pl">🇵🇱 Polski</button>
+    <button type="button" data-lang="ro" lang="ro">🇷🇴 Română</button>
+    <button type="button" data-lang="sk" lang="sk">🇸🇰 Slovenčina</button>
+    <button type="button" data-lang="sl" lang="sl">🇸🇮 Slovenščina</button>
+    <button type="button" data-lang="fi" lang="fi">🇫🇮 Suomi</button>
+    <button type="button" data-lang="sv" lang="sv">🇸🇪 Svenska</button>
+  </nav>
 
   <!-- =============================================================
        TÍTULO, CATEGORIA E ETIQUETAS
        ============================================================= -->
   <div class="cabecalho">
-    <h1>Guia: instalar LineageOS em handhelds AYN</h1>
+    <h1 id="titulo">Guia: instalar LineageOS em consolas AYN</h1>
     <div class="meta">
       <span class="categoria">Handhelds</span>
       <span class="etiqueta">ayn</span>
       <span class="etiqueta">lineageos</span>
-      <span class="etiqueta">guia</span>
+      <span class="etiqueta" id="etiqueta-guia">guia</span>
     </div>
   </div>
 
@@ -39,205 +72,117 @@
         <strong>DarkevilPT</strong>
         <span class="nome">João</span>
         <span class="selo">Líder</span>
-        <!-- Muda a data quando atualizares o guia (há outra na cronologia, mais abaixo) -->
         <a class="quando" href="#post-1"><time datetime="2026-12-29">29 dez 2026</time> · #1</a>
       </header>
 
       <!-- =============================================================
            EDITA AQUI: o teu guia começa nesta div
            ============================================================= -->
-      <div class="cooked">
+      <div class="cooked" id="guia">
 
         <!-- ================= INTRODUÇÃO ================= -->
         <p>Olá 👋</p>
-        <p>Este é o meu guia para instalar o <a href="https://lineageos.org/">LineageOS</a> nos handhelds da <strong>AYN</strong>: que modelos têm versão oficial, o que precisas de preparar e os passos, por ordem. Não substitui o wiki do LineageOS. Antes de instalares, abre também o guia oficial do teu modelo (está ligado na tabela).</p>
-        <p class="nota">📅 Confirmado a <strong>29 de dezembro de 2026</strong> no wiki e nas transferências oficiais do LineageOS. Os passos seguem os guias oficiais e ainda não foram testados num aparelho. <span class="verificar">verificar</span></p>
+        <p>Este guia mostra, em poucos passos, como instalar o <a href="https://lineageos.org/">LineageOS</a> numa <strong>consola AYN</strong>: o que precisas, como gravar o sistema e o que deves evitar. 🚀</p>
+        <p class="nota">📅 Confirmado a 29 de dezembro de 2026 no wiki oficial do LineageOS. Os passos seguem os guias oficiais e ainda não foram testados num aparelho. <span class="verificar">verificar</span></p>
+        <img src="assets/hero.jpg" alt="Ilustração de uma consola portátil com um cabo USB ligado">
 
-        <!-- ================= MODELOS SUPORTADOS ================= -->
-        <h2 id="modelos">🎮 Modelos suportados</h2>
-        <!-- Cada linha <tr> é um aparelho -->
-        <div class="tabela">
-          <table>
-            <thead>
-              <tr><th>Aparelho</th><th>Código (guia)</th><th>Android de origem</th><th>Lineage OS</th><th>Build vista</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Odin 2</td><td><a href="https://wiki.lineageos.org/devices/odin2/install/"><code>odin2</code></a></td><td>13</td><td>24.0</td><td>24/12</td></tr>
-              <tr><td>Odin 2 Mini</td><td><a href="https://wiki.lineageos.org/devices/odin2mini/install/"><code>odin2mini</code></a></td><td>13</td><td>24.0</td><td>26/12</td></tr>
-              <tr><td>Odin 2 Portal</td><td><a href="https://wiki.lineageos.org/devices/odin2portal/install/"><code>odin2portal</code></a></td><td>13</td><td>24.0</td><td>28/12</td></tr>
-              <tr><td>Thor (menos o Lite)</td><td><a href="https://wiki.lineageos.org/devices/odin2thor/install/"><code>odin2thor</code></a></td><td>13</td><td>24.0</td><td>28/12</td></tr>
-              <tr><td>Odin 3</td><td><a href="https://wiki.lineageos.org/devices/odin3/install/"><code>odin3</code></a></td><td>15</td><td>24.0</td><td>26/12</td></tr>
-              <tr><td>Odin 3 Portal</td><td><a href="https://wiki.lineageos.org/devices/odin3portal/install/"><code>odin3portal</code></a></td><td>15</td><td>24.0</td><td>25/12</td></tr>
-              <tr><td>Odin original (M0)</td><td><a href="https://wiki.lineageos.org/devices/odin_m0/install/"><code>odin_m0</code></a></td><td>não indicado</td><td>22.2</td><td>27/12</td></tr>
-              <tr><td>Odin original (M2)</td><td><a href="https://wiki.lineageos.org/devices/odin_m2/install/"><code>odin_m2</code></a></td><td>não indicado</td><td>22.2</td><td>24/12</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>O LineageOS 24.0 é baseado no Android 17 e o 22.2 no Android 15. «Build vista» é a data da build mais recente a 29/12/2026; são <em>nightly</em> (saem novas com frequência), por isso descarrega sempre a última.</p>
+        <!-- ================= MODELOS =================
+             Substitui o texto de cada ficha por "consola AYN" se preferires.
+             Os endereços levam à página oficial de cada aparelho. -->
+        <h2>📋 Consolas AYN com LineageOS oficial</h2>
+        <p>O LineageOS tem versões oficiais para estas consolas AYN. Toca na tua para veres a versão certa e o guia oficial de instalação:</p>
+        <p class="chips">
+          <a href="https://wiki.lineageos.org/devices/odin2/">🎮 Odin 2</a>
+          <a href="https://wiki.lineageos.org/devices/odin2mini/">🎮 Odin 2 Mini</a>
+          <a href="https://wiki.lineageos.org/devices/odin2portal/">🎮 Odin 2 Portal</a>
+          <a href="https://wiki.lineageos.org/devices/odin2thor/">🎮 Thor</a>
+          <a href="https://wiki.lineageos.org/devices/odin3/">🎮 Odin 3</a>
+          <a href="https://wiki.lineageos.org/devices/odin3portal/">🎮 Odin 3 Portal</a>
+          <a href="https://wiki.lineageos.org/devices/odin_m0/">🎮 Odin original (M0)</a>
+          <a href="https://wiki.lineageos.org/devices/odin_m2/">🎮 Odin original (M2)</a>
+        </p>
         <blockquote>
-          <p><strong>Ficam de fora:</strong> o <strong>Thor Lite</strong> (usa um Snapdragon 865; a versão <code>odin2thor</code> é para o QCS8550) e o <strong>Loki</strong> (é um PC com Windows, não um aparelho Android).</p>
+          <p>💡 As consolas Odin 2 e o Thor usam o LineageOS 24.0 e pedem Android 13 de origem; as Odin 3 usam o 24.0 e pedem Android 15. O Odin original usa o 22.2. 🚫 O Thor Lite e o Loki não têm suporte.</p>
         </blockquote>
 
         <!-- ================= ANTES DE COMEÇAR ================= -->
-        <h2 id="antes">🧰 Antes de começar</h2>
-
-        <h3>O que precisas</h3>
+        <h2>🧰 Antes de começar</h2>
         <ul>
-          <li>Um computador (Windows, macOS ou Linux) com <code>adb</code> e <code>fastboot</code>. Vê <a href="https://wiki.lineageos.org/adb_fastboot_guide.html">como instalar</a> ou descarrega as <em>platform-tools</em> da Google: <a href="https://dl.google.com/android/repository/platform-tools-latest-windows.zip">Windows</a> ou <a href="https://dl.google.com/android/repository/platform-tools-latest-linux.zip">Linux</a>. No macOS: <code>brew install --cask android-platform-tools</code>.</li>
-          <li>No Windows, os <a href="https://developer.android.com/studio/run/win-usb">controladores USB</a>.</li>
-          <li>Um bom cabo USB e o aparelho com a bateria carregada.</li>
+          <li>💻 Um computador com <code>adb</code> e <code>fastboot</code> — <a href="https://wiki.lineageos.org/adb_fastboot_guide.html">como instalar</a>.</li>
+          <li>🔌 Um bom cabo USB e a consola com bateria.</li>
+          <li>🎮 Confirma no guia oficial que o modelo e o Android de origem são os certos.</li>
+          <li>💾 Copia os saves e os ficheiros para o computador: a instalação apaga tudo.</li>
+          <li>🧹 Remove as contas Google da consola.</li>
+          <li>⚙️ Ativa a <em>Depuração USB</em> nas opções de programador.</li>
         </ul>
+        <img src="assets/preparar.jpg" alt="Ilustração de um computador, cabo USB, consola e cópia de segurança">
 
-        <h3>No aparelho, ainda com o sistema de origem</h3>
+        <!-- ================= INSTALAÇÃO ================= -->
+        <h2>🛠️ Instalar em 7 passos</h2>
+        <p>Descarrega no <a href="https://download.lineageos.org/">portal do LineageOS</a>, na página da tua consola, o ZIP do sistema, o <code>recovery.img</code> e os ficheiros <code>boot.img</code>, <code>dtbo.img</code>, <code>vbmeta.img</code> e <code>vendor_boot.img</code>. Guarda tudo na mesma pasta e abre lá o terminal.</p>
         <ol>
-          <li>Confirma que o teu modelo é <strong>exatamente</strong> o do guia oficial. Depois, arranca o sistema da AYN pelo menos uma vez e vê se está tudo a funcionar.</li>
-          <li>Vê a versão do Android nas definições, em <em>Acerca</em>. Tem de ser a da tabela: <strong>Android 13</strong> na família Odin 2 (incluindo o Thor) e <strong>Android 15</strong> na família Odin 3. Se estiver acima ou abaixo, tens de subir ou descer de versão primeiro. O wiki não explica como; usa só ficheiros oficiais da AYN para o teu modelo. <span class="verificar">verificar onde os obter</span></li>
-          <li><strong>Copia tudo o que queres guardar</strong> (saves, ROMs, capturas) para o computador. A instalação apaga o armazenamento interno.</li>
-          <li><strong>Remove todas as contas Google</strong>, para não ficares preso na proteção contra reposição de fábrica.</li>
-          <li>Ativa a <em>depuração USB</em>: em <em>Acerca</em>, toca 7 vezes em <em>Número de compilação</em>; depois, em <em>Opções de programador</em>, liga <em>Depuração USB</em>.</li>
-          <li>Liga o cabo, aceita o pedido de autorização no aparelho e confirma no computador que ele aparece:
-            <pre><code>adb devices</code></pre>
-          </li>
-        </ol>
-
-        <h3>Ficheiros a descarregar</h3>
-        <p>Tudo em <code>https://download.lineageos.org/devices/NOMEDECODIGO/builds</code> (por exemplo, <a href="https://download.lineageos.org/devices/odin2/builds">o do Odin 2</a>). Põe os ficheiros todos na mesma pasta e abre o terminal nessa pasta.</p>
-        <div class="tabela">
-          <table>
-            <thead>
-              <tr><th>Família</th><th>Ficheiros</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Odin 2, Thor, Odin 3</td><td><code>boot.img</code> <code>dtbo.img</code> <code>vbmeta.img</code> <code>vendor_boot.img</code> <code>recovery.img</code> e o ZIP do LineageOS 24.0</td></tr>
-              <tr><td>Odin original (M0 / M2)</td><td><code>dtbo.img</code> <code>boot.img</code> e o ZIP do LineageOS 22.2</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="nota">A página de transferências mostra outros ficheiros; os guias dizem para os ignorar.</p>
-
-        <!-- ================= AVISOS ================= -->
-        <h2 id="avisos">⚠️ Avisos</h2>
-        <blockquote class="aviso">
-          <ul>
-            <li><strong>Se um passo falhar, pára.</strong> Não continues «a ver se dá».</li>
-            <li><strong>Faz cópia de segurança.</strong> O <em>Format data</em> apaga tudo o que está no armazenamento interno. Por precaução, tira também o cartão microSD.</li>
-            <li><strong>Sem garantia:</strong> o LineageOS é fornecido tal como está e instalas por tua conta e risco.</li>
-            <li><strong>Garantia da AYN:</strong> pergunta à marca se instalar outro sistema a afeta. <span class="verificar">verificar</span></li>
-            <li><strong>Nunca uses imagens de um modelo noutro.</strong></li>
-            <li><strong>Bootloader:</strong> os guias de instalação oficiais destes modelos <strong>não têm um passo de desbloqueio</strong>. Não acrescentes comandos que não estejam no guia do teu modelo. E não tentes voltar a bloquear o bootloader: o <a href="https://wiki.lineageos.org/faq#canshould-i-relock-my-bootloader">wiki avisa</a> que o aparelho pode ficar inutilizado.</li>
-          </ul>
-        </blockquote>
-
-        <!-- ================= INSTALAÇÃO: ODIN 2, THOR, ODIN 3 ================= -->
-        <h2 id="instalar">🛠️ Instalar no Odin 2, Thor e Odin 3 (LineageOS 24.0)</h2>
-        <p>Os passos são os mesmos para os seis modelos; só mudam os ficheiros.</p>
-        <ol>
-          <li>Desliga o aparelho e entra no <em>bootloader</em>: carrega sem largar em <strong>Volume − + Power</strong>. Confirma que o computador o vê:
+          <li>Desliga a consola e entra no <em>bootloader</em> com <strong>Volume − + Power</strong>. Confirma que o computador a vê:
             <pre><code>fastboot devices</code></pre>
           </li>
-          <li>Grava as partições adicionais:
+          <li>Grava as partições:
             <pre><code>fastboot flash boot boot.img
 fastboot flash dtbo dtbo.img
 fastboot flash vbmeta vbmeta.img
 fastboot flash vendor_boot vendor_boot.img</code></pre>
           </li>
-          <li>Reinicia o bootloader:
+          <li>Reinicia para o <em>bootloader</em>:
             <pre><code>fastboot reboot bootloader</code></pre>
           </li>
           <li>Grava o <strong>Lineage Recovery</strong>:
             <pre><code>fastboot flash recovery recovery.img</code></pre>
           </li>
-          <li>No menu do bootloader, escolhe <strong>Recovery</strong> (os botões de volume mudam de opção, o Power confirma). Tem de aparecer o logótipo do LineageOS; se não aparecer, entraste no recovery errado: volta ao passo 1.</li>
-          <li>No recovery, escolhe <strong>Factory Reset → Format data / factory reset</strong> e confirma. <strong>Isto apaga tudo.</strong> Depois volta ao menu principal.</li>
-          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e, no computador, envia o ZIP (troca pelo nome do teu ficheiro):
+          <li>No menu, escolhe <strong>Recovery</strong> (Volume muda de opção, Power confirma). Tem de aparecer o logótipo do LineageOS. ✅</li>
+          <li>No recovery, escolhe <strong>Factory Reset → Format data / factory reset</strong>. 💥 Isto apaga tudo!</li>
+          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e envia o ZIP (troca pelo nome do teu ficheiro):
             <pre><code>adb -d sideload lineage-24.0-AAAAMMDD-nightly-NOMEDECODIGO-signed.zip</code></pre>
-          </li>
-          <li><strong>Não reinicies já</strong> se quiseres Google Apps (ver abaixo).</li>
-          <li>Para terminar, toca na seta para voltar e escolhe <strong>Reboot system now</strong>. O primeiro arranque pode demorar até cerca de 15 minutos.</li>
-        </ol>
-
-        <!-- ================= INSTALAÇÃO: ODIN ORIGINAL ================= -->
-        <h2 id="odin-original">🕹️ Instalar no Odin original (LineageOS 22.2)</h2>
-        <p>Primeiro, descobre a tua revisão. No bootloader, olha para a orientação do texto verde grande <strong>START</strong>: virado para a <strong>esquerda</strong> é <code>odin_m0</code>, para a <strong>direita</strong> é <code>odin_m2</code>.</p>
-        <p>⚠️ Aqui os comandos são <strong>diferentes</strong>: só se grava o <code>dtbo</code>, e o recovery é o ficheiro <code>boot.img</code>.</p>
-        <ol>
-          <li>Com o aparelho desligado, entra no bootloader com <strong>Volume − + Power</strong> e grava:
-            <pre><code>fastboot flash dtbo dtbo.img
-fastboot reboot bootloader
-fastboot flash boot boot.img</code></pre>
-          </li>
-          <li>Segue os passos 5 a 9 da secção anterior, com o ZIP do LineageOS 22.2:
-            <pre><code>adb -d sideload lineage-22.2-AAAAMMDD-nightly-NOMEDECODIGO-signed.zip</code></pre>
+            Para terminar: <strong>Reboot system now</strong>. O primeiro arranque pode demorar 15 minutos. ⏳
           </li>
         </ol>
+        <blockquote>
+          <p>🛟 <strong>Odin original (M0/M2):</strong> os comandos são diferentes — só se grava <code>dtbo.img</code> e o recovery é o <code>boot.img</code>. Segue o guia oficial do teu modelo.</p>
+        </blockquote>
 
-        <!-- ================= GOOGLE APPS ================= -->
-        <h2 id="google">📦 Google Apps (opcional)</h2>
-        <p>O LineageOS não traz a Play Store. Se a quiseres, instala o pacote <strong>antes do primeiro arranque</strong>:</p>
-        <ol>
-          <li>Descarrega o <strong>MindTheGapps ARM64</strong> da versão certa: <a href="https://github.com/MindTheGapps/17.0.0-arm64/releases/latest">17.0.0 para o LineageOS 24.0</a> ou <a href="https://github.com/MindTheGapps/15.0.0-arm64/releases/latest">15.0.0 para o 22.2</a>.</li>
-          <li>Se, depois do sideload do LineageOS, o recovery perguntar se queres reiniciar para instalar <em>add-ons</em>, escolhe <strong>Yes</strong>.</li>
-          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e envia o pacote:
-            <pre><code>adb -d sideload MindTheGapps.zip</code></pre>
-          </li>
-          <li>Se aparecer <em>Signature verification failed</em>, escolhe <strong>Yes</strong>. É normal nos add-ons (no ZIP do LineageOS <strong>não</strong> é).</li>
-        </ol>
-        <p>Se já arrancaste sem elas, tens de fazer <em>factory reset</em> antes de as instalar. Em alternativa, há o <a href="https://wiki.lineageos.org/microg/">microG</a>, de código aberto.</p>
-
-        <!-- ================= DEPOIS DE INSTALAR ================= -->
-        <h2 id="depois">✅ Depois de instalar</h2>
-        <ul>
-          <li>Testa comandos, sticks, ecrã (no Thor, os dois), som, Wi-Fi, Bluetooth e ventoinha.</li>
-          <li><strong>Atualizações:</strong> em <em>Definições → Sistema → Atualizador</em> (<em>Settings → System → Updater</em>). É o método recomendado e mantém as Google Apps.</li>
-          <li>Repõe os teus saves e volta a instalar os emuladores e jogos.</li>
-          <li>Apps que verificam a integridade do dispositivo (por exemplo, algumas de banco) <a href="https://wiki.lineageos.org/quirks/snet/">não vão funcionar</a>.</li>
-          <li>Não removas apps de sistema. O projeto também não dá suporte a <em>root</em>.</li>
-        </ul>
+        <!-- ================= AVISOS ================= -->
+        <h2>⚠️ Avisos</h2>
+        <blockquote class="aviso">
+          <ul>
+            <li>🛑 Se um passo falhar, pára: não continues «a ver se dá».</li>
+            <li>💾 Faz uma cópia de segurança antes de começar.</li>
+            <li>🧾 Instalas por tua conta e risco; o LineageOS não dá garantia.</li>
+            <li>🔒 Os guias oficiais não têm um passo de desbloqueio do <em>bootloader</em>. Não tentes voltar a bloqueá-lo.</li>
+            <li>📦 Google Apps (opcional): instala-as antes do primeiro arranque.</li>
+          </ul>
+        </blockquote>
 
         <!-- ================= PERGUNTAS FREQUENTES =================
-             Cada pergunta é um bloco <details> ... </details>.
-             Copia um bloco inteiro para acrescentar outra. -->
-        <h2 id="faq">❓ Perguntas frequentes</h2>
-
+             Cada pergunta é um bloco <details> ... </details>. -->
+        <h2>❓ Perguntas frequentes</h2>
         <details>
           <summary>Tenho de desbloquear o bootloader?</summary>
-          <p>Os guias de instalação oficiais dos oito modelos da tabela não incluem esse passo (verificado a 29/12/2026). Se o <code>fastboot</code> recusar gravar, pára e confirma no guia do teu modelo ou pergunta à comunidade.</p>
+          <p>Não: os guias oficiais destes modelos não incluem esse passo. Se o <code>fastboot</code> recusar gravar, pára e confirma no guia do teu modelo. 🛑</p>
         </details>
-
-        <details>
-          <summary>O meu aparelho não aparece em <code>adb devices</code></summary>
-          <p>Confirma que a depuração USB está ligada, aceita a pergunta no ecrã do aparelho e experimenta outro cabo ou porta. No Windows, confirma os controladores no Gestor de Dispositivos.</p>
-        </details>
-
-        <details>
-          <summary>O <code>fastboot</code> diz <em>No such file or directory</em></summary>
-          <p>Não está a encontrar o ficheiro. Abre o terminal na pasta certa, escreve o caminho completo ou arrasta o ficheiro para a janela do terminal.</p>
-        </details>
-
         <details>
           <summary>O sideload parou nos 47%. Estragou?</summary>
-          <p>Segundo o wiki, não necessariamente: às vezes termina em 47% com <em>Success</em> ou <em>No error</em> e está tudo bem. Vê o que diz o ecrã do aparelho.</p>
+          <p>Segundo o wiki, não necessariamente: às vezes termina em 47% com <em>Success</em> e está tudo bem. Vê o que diz o ecrã da consola. 🤔</p>
         </details>
-
         <details>
-          <summary>Posso voltar ao sistema da AYN?</summary>
-          <p>O wiki do LineageOS não explica o regresso. Vais precisar das imagens oficiais da AYN para o teu modelo. Confirma que existem <strong>antes</strong> de instalares. <span class="verificar">verificar</span></p>
+          <summary>Algumas apps deixam de funcionar?</summary>
+          <p>Sim: apps que verificam a integridade do dispositivo (por exemplo, apps de banco) <a href="https://wiki.lineageos.org/quirks/snet/">não vão funcionar</a>. 🏦</p>
         </details>
-
         <details>
-          <summary>Fico sem os perfis de desempenho e de ventoinha da AYN?</summary>
-          <p>O software próprio da AYN não vem com o LineageOS. Falta confirmar o que há de equivalente em cada modelo. <span class="verificar">verificar</span></p>
+          <summary>Posso voltar atrás?</summary>
+          <p>O wiki não explica como voltar ao sistema da AYN: precisas das imagens oficiais da marca. Confirma que as tens <strong>antes</strong> de instalar. <span class="verificar">verificar</span></p>
         </details>
 
-        <!-- ================= FONTES ================= -->
-        <h2 id="fontes">🔗 Fontes</h2>
-        <ul>
-          <li><a href="https://wiki.lineageos.org/devices/#ayn">Wiki do LineageOS: aparelhos AYN</a> (os guias de instalação estão ligados na tabela)</li>
-          <li><a href="https://download.lineageos.org/">Transferências oficiais do LineageOS</a></li>
-          <li><a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Atualizar</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Integridade do dispositivo</a></li>
-          <li><a href="https://www.ayntec.com/products/ayn-thor">Loja da AYN: Thor</a> (chip do Thor Lite)</li>
-        </ul>
-        <p>Boa instalação! 🚀</p>
+        <!-- ================= LIGAÇÕES ÚTEIS ================= -->
+        <h2>🔗 Ligações úteis</h2>
+        <p><a href="https://wiki.lineageos.org/devices/#ayn">Consolas AYN no wiki</a> · <a href="https://download.lineageos.org/">Transferências</a> · <a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Atualizar</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Integridade do dispositivo</a></p>
+        <p>Boa instalação! 🚀🎮</p>
 
       </div>
       <!-- =============================================================
@@ -260,6 +205,7 @@ fastboot flash boot boot.img</code></pre>
   </footer>
 </main>
 
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

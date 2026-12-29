@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guia: instalar LineageOS em consolas AYN · DarkevilPT</title>
-  <meta name="description" id="descricao" content="Guia em português para instalar o LineageOS numa consola AYN.">
+  <title>Guide: install LineageOS on AYN consoles · DarkevilPT</title>
+  <meta name="description" id="descricao" content="Step-by-step guide to installing LineageOS on an AYN console.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230088cc'/%3E%3Cpath d='M9 13h6M12 10v6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='12' r='2' fill='white'/%3E%3Ccircle cx='24' cy='19' r='2' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -24,14 +24,16 @@
   <!-- =============================================================
        BARRA DE LÍNGUAS (27 países da UE). Cada botão muda o texto da página.
        ============================================================= -->
-  <nav class="idiomas" aria-label="Idiomas / Languages">
-    <button type="button" data-lang="pt" lang="pt" aria-pressed="true">🇵🇹 Português</button>
+  <nav class="idiomas" aria-label="Languages / Idiomas">
+    <button type="button" data-lang="en" lang="en" aria-pressed="true">🇮🇪 English</button>
+    <button type="button" data-lang="pt" lang="pt">🇵🇹 Português</button>
     <button type="button" data-lang="es" lang="es">🇪🇸 Español</button>
     <button type="button" data-lang="fr" lang="fr">🇫🇷 Français</button>
     <button type="button" data-lang="de" lang="de">🇩🇪 Deutsch</button>
     <button type="button" data-lang="it" lang="it">🇮🇹 Italiano</button>
     <button type="button" data-lang="nl" lang="nl">🇳🇱 Nederlands</button>
-    <button type="button" data-lang="en" lang="en">🇮🇪 English</button>
+    <button type="button" data-lang="de" lang="de">🇦🇹 Österreich</button>
+    <button type="button" data-lang="nl" lang="nl">🇧🇪 België</button>
     <button type="button" data-lang="bg" lang="bg">🇧🇬 Български</button>
     <button type="button" data-lang="cs" lang="cs">🇨🇿 Čeština</button>
     <button type="button" data-lang="da" lang="da">🇩🇰 Dansk</button>
@@ -56,12 +58,12 @@
        TÍTULO, CATEGORIA E ETIQUETAS
        ============================================================= -->
   <div class="cabecalho">
-    <h1 id="titulo">Guia: instalar LineageOS em consolas AYN</h1>
+    <h1 id="titulo">Guide: install LineageOS on AYN consoles</h1>
     <div class="meta">
       <span class="categoria">Handhelds</span>
       <span class="etiqueta">ayn</span>
       <span class="etiqueta">lineageos</span>
-      <span class="etiqueta" id="etiqueta-guia">guia</span>
+      <span class="etiqueta" id="etiqueta-guia">guide</span>
     </div>
   </div>
 
@@ -72,25 +74,25 @@
         <strong>DarkevilPT</strong>
         <span class="nome">João</span>
         <span class="selo">Líder</span>
-        <a class="quando" href="#post-1"><time datetime="2026-12-29">29 dez 2026</time> · #1</a>
+        <a class="quando" href="#post-1"><time datetime="2026-12-29">29 Dec 2026</time> · #1</a>
       </header>
 
       <!-- =============================================================
-           EDITA AQUI: o teu guia começa nesta div
+           EDIT HERE: your guide starts in this div
            ============================================================= -->
       <div class="cooked" id="guia">
 
         <!-- ================= INTRODUÇÃO ================= -->
-        <p>Olá 👋</p>
-        <p>Este guia mostra, em poucos passos, como instalar o <a href="https://lineageos.org/">LineageOS</a> numa <strong>consola AYN</strong>: o que precisas, como gravar o sistema e o que deves evitar. 🚀</p>
-        <p class="nota">📅 Confirmado a 29 de dezembro de 2026 no wiki oficial do LineageOS. Os passos seguem os guias oficiais e ainda não foram testados num aparelho. <span class="verificar">verificar</span></p>
-        <img src="assets/hero.jpg" alt="Ilustração de uma consola portátil com um cabo USB ligado">
+        <p>Hello 👋</p>
+        <p>This guide shows, in a few steps, how to install <a href="https://lineageos.org/">LineageOS</a> on an <strong>AYN console</strong>: what you need, how to flash the system and what to avoid. 🚀</p>
+        <p class="nota">📅 Checked on 29 December 2026 on the official LineageOS wiki. The steps follow the official guides and have not been tested on a device yet. <span class="verificar">verify</span></p>
+        <img src="assets/hero.jpg" alt="Illustration of a handheld console with a USB cable plugged in">
 
-        <!-- ================= MODELOS =================
-             Substitui o texto de cada ficha por "consola AYN" se preferires.
-             Os endereços levam à página oficial de cada aparelho. -->
-        <h2>📋 Consolas AYN com LineageOS oficial</h2>
-        <p>O LineageOS tem versões oficiais para estas consolas AYN. Toca na tua para veres a versão certa e o guia oficial de instalação:</p>
+        <!-- ================= MODELS =================
+             Replace each chip's text with "AYN console" if you prefer.
+             The links go to each device's official page. -->
+        <h2>📋 AYN consoles with official LineageOS</h2>
+        <p>LineageOS has official builds for these AYN consoles. Tap yours to see the right version and the official install guide:</p>
         <p class="chips">
           <a href="https://wiki.lineageos.org/devices/odin2/">🎮 Odin 2</a>
           <a href="https://wiki.lineageos.org/devices/odin2mini/">🎮 Odin 2 Mini</a>
@@ -102,87 +104,87 @@
           <a href="https://wiki.lineageos.org/devices/odin_m2/">🎮 Odin original (M2)</a>
         </p>
         <blockquote>
-          <p>💡 As consolas Odin 2 e o Thor usam o LineageOS 24.0 e pedem Android 13 de origem; as Odin 3 usam o 24.0 e pedem Android 15. O Odin original usa o 22.2. 🚫 O Thor Lite e o Loki não têm suporte.</p>
+          <p>💡 Odin 2 consoles and the Thor use LineageOS 24.0 and require stock Android 13; Odin 3 consoles use 24.0 and require Android 15. The original Odin uses 22.2. 🚫 Thor Lite and Loki are not supported.</p>
         </blockquote>
 
         <!-- ================= ANTES DE COMEÇAR ================= -->
-        <h2>🧰 Antes de começar</h2>
+        <h2>🧰 Before you start</h2>
         <ul>
-          <li>💻 Um computador com <code>adb</code> e <code>fastboot</code> — <a href="https://wiki.lineageos.org/adb_fastboot_guide.html">como instalar</a>.</li>
-          <li>🔌 Um bom cabo USB e a consola com bateria.</li>
-          <li>🎮 Confirma no guia oficial que o modelo e o Android de origem são os certos.</li>
-          <li>💾 Copia os saves e os ficheiros para o computador: a instalação apaga tudo.</li>
-          <li>🧹 Remove as contas Google da consola.</li>
-          <li>⚙️ Ativa a <em>Depuração USB</em> nas opções de programador.</li>
+          <li>💻 A computer with <code>adb</code> and <code>fastboot</code> — <a href="https://wiki.lineageos.org/adb_fastboot_guide.html">how to install</a>.</li>
+          <li>🔌 A good USB cable and a charged console.</li>
+          <li>🎮 Check in the official guide that the model and stock Android version are right.</li>
+          <li>💾 Copy your saves and files to the computer: installation erases everything.</li>
+          <li>🧹 Remove the Google accounts from the console.</li>
+          <li>⚙️ Enable <em>USB debugging</em> in developer options.</li>
         </ul>
-        <img src="assets/preparar.jpg" alt="Ilustração de um computador, cabo USB, consola e cópia de segurança">
+        <img src="assets/preparar.jpg" alt="Illustration of a computer, USB cable, console and backup">
 
         <!-- ================= INSTALAÇÃO ================= -->
-        <h2>🛠️ Instalar em 7 passos</h2>
-        <p>Descarrega no <a href="https://download.lineageos.org/">portal do LineageOS</a>, na página da tua consola, o ZIP do sistema, o <code>recovery.img</code> e os ficheiros <code>boot.img</code>, <code>dtbo.img</code>, <code>vbmeta.img</code> e <code>vendor_boot.img</code>. Guarda tudo na mesma pasta e abre lá o terminal.</p>
+        <h2>🛠️ Install in 7 steps</h2>
+        <p>On the <a href="https://download.lineageos.org/">LineageOS download portal</a>, on your console's page, download the system ZIP, <code>recovery.img</code> and the files <code>boot.img</code>, <code>dtbo.img</code>, <code>vbmeta.img</code> and <code>vendor_boot.img</code>. Put them all in the same folder and open a terminal there.</p>
         <ol>
-          <li>Desliga a consola e entra no <em>bootloader</em> com <strong>Volume − + Power</strong>. Confirma que o computador a vê:
+          <li>Power off the console and enter the <em>bootloader</em> with <strong>Volume Down + Power</strong>. Check that the computer sees it:
             <pre><code>fastboot devices</code></pre>
           </li>
-          <li>Grava as partições:
+          <li>Flash the partitions:
             <pre><code>fastboot flash boot boot.img
 fastboot flash dtbo dtbo.img
 fastboot flash vbmeta vbmeta.img
 fastboot flash vendor_boot vendor_boot.img</code></pre>
           </li>
-          <li>Reinicia para o <em>bootloader</em>:
+          <li>Reboot to the <em>bootloader</em>:
             <pre><code>fastboot reboot bootloader</code></pre>
           </li>
-          <li>Grava o <strong>Lineage Recovery</strong>:
+          <li>Flash <strong>Lineage Recovery</strong>:
             <pre><code>fastboot flash recovery recovery.img</code></pre>
           </li>
-          <li>No menu, escolhe <strong>Recovery</strong> (Volume muda de opção, Power confirma). Tem de aparecer o logótipo do LineageOS. ✅</li>
-          <li>No recovery, escolhe <strong>Factory Reset → Format data / factory reset</strong>. 💥 Isto apaga tudo!</li>
-          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e envia o ZIP (troca pelo nome do teu ficheiro):
+          <li>In the menu, choose <strong>Recovery</strong> (Volume cycles options, Power confirms). The LineageOS logo must appear. ✅</li>
+          <li>In recovery, choose <strong>Factory Reset → Format data / factory reset</strong>. 💥 This erases everything!</li>
+          <li>Choose <strong>Apply update → Apply from ADB</strong> and send the ZIP (replace with your file name):
             <pre><code>adb -d sideload lineage-24.0-AAAAMMDD-nightly-NOMEDECODIGO-signed.zip</code></pre>
-            Para terminar: <strong>Reboot system now</strong>. O primeiro arranque pode demorar 15 minutos. ⏳
+            To finish: <strong>Reboot system now</strong>. The first boot can take up to 15 minutes. ⏳
           </li>
         </ol>
         <blockquote>
-          <p>🛟 <strong>Odin original (M0/M2):</strong> os comandos são diferentes — só se grava <code>dtbo.img</code> e o recovery é o <code>boot.img</code>. Segue o guia oficial do teu modelo.</p>
+          <p>🛟 <strong>Original Odin (M0/M2):</strong> the commands differ — only <code>dtbo.img</code> is flashed, and recovery is <code>boot.img</code>. Follow your model's official guide.</p>
         </blockquote>
 
         <!-- ================= AVISOS ================= -->
-        <h2>⚠️ Avisos</h2>
+        <h2>⚠️ Warnings</h2>
         <blockquote class="aviso">
           <ul>
-            <li>🛑 Se um passo falhar, pára: não continues «a ver se dá».</li>
-            <li>💾 Faz uma cópia de segurança antes de começar.</li>
-            <li>🧾 Instalas por tua conta e risco; o LineageOS não dá garantia.</li>
-            <li>🔒 Os guias oficiais não têm um passo de desbloqueio do <em>bootloader</em>. Não tentes voltar a bloqueá-lo.</li>
-            <li>📦 Google Apps (opcional): instala-as antes do primeiro arranque.</li>
+            <li>🛑 If a step fails, stop; do not carry on "to see if it works".</li>
+            <li>💾 Make a backup before you start.</li>
+            <li>🧾 You install at your own risk; LineageOS comes with no warranty.</li>
+            <li>🔒 The official guides have no <em>bootloader</em> unlock step. Do not try to lock it again.</li>
+            <li>📦 Google Apps (optional): install them before the first boot.</li>
           </ul>
         </blockquote>
 
         <!-- ================= PERGUNTAS FREQUENTES =================
              Cada pergunta é um bloco <details> ... </details>. -->
-        <h2>❓ Perguntas frequentes</h2>
+        <h2>❓ Frequently asked questions</h2>
         <details>
-          <summary>Tenho de desbloquear o bootloader?</summary>
-          <p>Não: os guias oficiais destes modelos não incluem esse passo. Se o <code>fastboot</code> recusar gravar, pára e confirma no guia do teu modelo. 🛑</p>
+          <summary>Do I need to unlock the bootloader?</summary>
+          <p>No: the official guides for these models do not include that step. If <code>fastboot</code> refuses to flash, stop and check your model's guide. 🛑</p>
         </details>
         <details>
-          <summary>O sideload parou nos 47%. Estragou?</summary>
-          <p>Segundo o wiki, não necessariamente: às vezes termina em 47% com <em>Success</em> e está tudo bem. Vê o que diz o ecrã da consola. 🤔</p>
+          <summary>The sideload stopped at 47%. Is it broken?</summary>
+          <p>According to the wiki, not necessarily: sometimes it ends at 47% with <em>Success</em> and everything is fine. Check the console screen. 🤔</p>
         </details>
         <details>
-          <summary>Algumas apps deixam de funcionar?</summary>
-          <p>Sim: apps que verificam a integridade do dispositivo (por exemplo, apps de banco) <a href="https://wiki.lineageos.org/quirks/snet/">não vão funcionar</a>. 🏦</p>
+          <summary>Do some apps stop working?</summary>
+          <p>Yes: apps that check device integrity (banking apps, for example) <a href="https://wiki.lineageos.org/quirks/snet/">will not work</a>. 🏦</p>
         </details>
         <details>
-          <summary>Posso voltar atrás?</summary>
-          <p>O wiki não explica como voltar ao sistema da AYN: precisas das imagens oficiais da marca. Confirma que as tens <strong>antes</strong> de instalar. <span class="verificar">verificar</span></p>
+          <summary>Can I go back?</summary>
+          <p>The wiki does not explain how to return to AYN's system: you need the brand's official images. Make sure you have them <strong>before</strong> installing. <span class="verificar">verify</span></p>
         </details>
 
         <!-- ================= LIGAÇÕES ÚTEIS ================= -->
-        <h2>🔗 Ligações úteis</h2>
-        <p><a href="https://wiki.lineageos.org/devices/#ayn">Consolas AYN no wiki</a> · <a href="https://download.lineageos.org/">Transferências</a> · <a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Atualizar</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Integridade do dispositivo</a></p>
-        <p>Boa instalação! 🚀🎮</p>
+        <h2>🔗 Useful links</h2>
+        <p><a href="https://wiki.lineageos.org/devices/#ayn">AYN consoles on the wiki</a> · <a href="https://download.lineageos.org/">Downloads</a> · <a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Update</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Device integrity</a></p>
+        <p>Happy flashing! 🚀🎮</p>
 
       </div>
       <!-- =============================================================
@@ -190,18 +192,18 @@ fastboot flash vendor_boot vendor_boot.img</code></pre>
            ============================================================= -->
 
       <footer class="post-acoes">
-        <button type="button" id="partilhar" hidden>🔗 Copiar ligação</button>
+        <button type="button" id="partilhar" hidden>🔗 Copy link</button>
       </footer>
     </article>
 
     <aside class="cronologia" aria-hidden="true">
-      <div><span><b>1 / 1</b>29 dez 2026</span></div>
+      <div><span><b>1 / 1</b>29 Dec 2026</span></div>
     </aside>
   </div>
 
   <footer class="rodape">
-    Não é afiliado à AYN nem ao projeto LineageOS.<br>
-    <a href="https://github.com/DarkevilPT/darkevilpt.github.io/blob/main/index.html">Editar no GitHub</a>
+    Not affiliated with AYN or the LineageOS project.<br>
+    <a href="https://github.com/DarkevilPT/darkevilpt.github.io/blob/main/index.html">Edit on GitHub</a>
   </footer>
 </main>
 

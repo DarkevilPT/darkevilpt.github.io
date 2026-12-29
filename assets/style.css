@@ -109,18 +109,17 @@ a:hover { text-decoration: underline; }
 .rodape a { color: inherit; text-decoration: underline; }
 
 /* ---------- Telemóvel ---------- */
-@media (max-width: 640px) {
+@media (max-width: 700px) {
   .pagina { padding: 16px 8px 32px; }
   .cabecalho { padding: 0 6px; }
   .cabecalho h1 { font-size: 22px; }
   .post {
     padding: 14px 14px 8px;
-    grid-template-columns: 40px minmax(0, 1fr);
-    grid-template-areas: "avatar meta" "corpo corpo" "acoes acoes";
-    column-gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "meta" "corpo" "acoes";
   }
-  .avatar { width: 40px; height: 40px; font-size: 18px; margin-bottom: 12px; }
-  .post-meta { align-self: start; min-height: 40px; }
+  .avatar { display: none; }
+  .post-meta { min-width: 0; }
   .cooked { font-size: 15px; }
   .cooked h2 { font-size: 20px; }
   .cooked ul, .cooked ol { padding-left: 22px; }
@@ -144,7 +143,7 @@ a:hover { text-decoration: underline; }
 .idiomas button:focus-visible { outline: 2px solid var(--principal); outline-offset: 2px; }
 
 /* ---------- Imagens e fichas das consolas ---------- */
-.cooked img { max-width: 100%; height: auto; display: block; border-radius: 6px; margin: 0 0 14px; }
+.cooked img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin: 0 0 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips a { display: inline-block; font-size: 14px; padding: 3px 10px; border-radius: 14px; background: var(--realce); border: 1px solid var(--linha); }
 .chips a:hover { border-color: var(--principal); text-decoration: none; }

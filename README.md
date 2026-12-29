@@ -79,6 +79,10 @@ Search the page for the **VERIFY** tags: these are points that could not be conf
 
 Versions and requirements were checked on 29 December 2026 on the official LineageOS wiki (`wiki.lineageos.org/devices/<codename>/install/` and `download.lineageos.org`): LineageOS 24.0 for Odin 2, Odin 2 Mini, Odin 2 Portal, Thor, Odin 3 and Odin 3 Portal; 22.2 for the original Odin (M0/M2). Stock Android 13 for the Odin 2 family, Android 15 for the Odin 3 family. The official guides do not contain a bootloader-unlock step. Images are AI-generated illustrations.
 
+## Bonus section
+
+The guide ends with an illustrative, untested Blood snippet (syntax checked against `https://github.com/anomalyco/blood`, branch `dev`, `docs/guide/language.md`, 29 Dec 2026). If you edit it, re-check the syntax against the Blood docs; the README language copies do not include it.
+
 ## The guide in 27 EU languages
 
 <details>

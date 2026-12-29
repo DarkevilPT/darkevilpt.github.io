@@ -3,151 +3,263 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Handhelds dedicados à instalação de LineageOS em aparelhos AYN · DarkevilPT — Comunidade</title>
-  <meta name="description" content="Comunidade de exemplo sobre handhelds AYN com LineageOS.">
+  <title>Guia: instalar LineageOS em handhelds AYN · DarkevilPT</title>
+  <meta name="description" content="Guia em português para instalar o LineageOS nos handhelds AYN: Odin, Odin 2, Thor e Odin 3.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230088cc'/%3E%3Cpath d='M9 13h6M12 10v6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='12' r='2' fill='white'/%3E%3Ccircle cx='24' cy='19' r='2' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
-  <script>try { var t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
 
-  <header class="topbar">
-    <div class="topbar-in">
-      <button class="icone" id="menu-btn" type="button" aria-label="Abrir categorias" aria-expanded="false">☰</button>
-      <a class="marca" href="index.html">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0088cc"/><path d="M9 13h6M12 10v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="12" r="2" fill="#fff"/><circle cx="24" cy="19" r="2" fill="#fff"/></svg>
-        <span>DarkevilPT<span class="extenso"> — Comunidade</span></span>
-      </a>
-      <nav class="topnav" aria-label="Principal">
-        <a href="index.html">Início</a>
-        <a href="index.html#categorias">Categorias</a>
-        <a href="index.html#sobre">Sobre</a>
-      </nav>
-      <form class="procura" role="search" action="index.html" method="get">
-        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" name="q" type="search" placeholder="Procurar tópicos…" aria-label="Procurar tópicos">
-      </form>
-      <button class="icone" id="tema-btn" type="button" aria-label="Alternar tema claro/escuro" title="Tema claro/escuro"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" style="fill:currentColor"/></svg></button>
+<header class="topo">
+  <div class="topo-in">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0088cc"/><path d="M9 13h6M12 10v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="12" r="2" fill="#fff"/><circle cx="24" cy="19" r="2" fill="#fff"/></svg>
+    DarkevilPT
+  </div>
+</header>
+
+<main class="pagina">
+
+  <!-- =============================================================
+       TÍTULO, CATEGORIA E ETIQUETAS
+       ============================================================= -->
+  <div class="cabecalho">
+    <h1>Guia: instalar LineageOS em handhelds AYN</h1>
+    <div class="meta">
+      <span class="categoria">Handhelds</span>
+      <span class="etiqueta">ayn</span>
+      <span class="etiqueta">lineageos</span>
+      <span class="etiqueta">guia</span>
     </div>
-  </header>
+  </div>
 
-  <div class="wrap home">
+  <div class="topico">
+    <article class="post" id="post-1">
+      <div class="avatar" aria-hidden="true">D</div>
+      <header class="post-meta">
+        <strong>DarkevilPT</strong>
+        <span class="nome">João</span>
+        <span class="selo">Líder</span>
+        <!-- Muda a data quando atualizares o guia (há outra na cronologia, mais abaixo) -->
+        <a class="quando" href="#post-1"><time datetime="2026-12-29">29 dez 2026</time> · #1</a>
+      </header>
 
-    <!-- ===== BARRA LATERAL: categorias ===== -->
-    <nav class="lateral cartao" id="categorias" aria-label="Categorias">
-      <h2>Categorias</h2>
-      <ul>
-        <li><button type="button" data-filtro="" aria-pressed="true"><span class="quadrado"></span> Todas</button></li>
-        <li><button type="button" data-filtro="handhelds" aria-pressed="false"><span class="quadrado c-handhelds"></span> Handhelds</button></li>
-        <li><button type="button" data-filtro="lineage" aria-pressed="false"><span class="quadrado c-lineage"></span> LineageOS</button></li>
-        <li><button type="button" data-filtro="duvidas" aria-pressed="false"><span class="quadrado c-duvidas"></span> Dúvidas</button></li>
-        <li><button type="button" data-filtro="geral" aria-pressed="false"><span class="quadrado c-geral"></span> Geral</button></li>
-      </ul>
-      <h2>Ligações úteis</h2>
-      <ul>
-        <li><a href="https://wiki.lineageos.org/devices/#ayn">Wiki LineageOS (AYN)</a></li>
-        <li><a href="https://download.lineageos.org/">Transferências oficiais</a></li>
-        <li><a href="https://github.com/DarkevilPT">O meu GitHub</a></li>
-      </ul>
-    </nav>
+      <!-- =============================================================
+           EDITA AQUI: o teu guia começa nesta div
+           ============================================================= -->
+      <div class="cooked">
 
-    <main>
-      <!-- ===== BOAS-VINDAS: edita aqui ===== -->
-      <section class="boas-vindas cartao">
-        <h1>Handhelds dedicados à instalação de LineageOS em aparelhos AYN</h1>
-        <p>A minha página pessoal sobre consolas portáteis AYN com LineageOS. Começa pelo tópico fixado 👇</p>
-      </section>
+        <!-- ================= INTRODUÇÃO ================= -->
+        <p>Olá 👋</p>
+        <p>Este é o meu guia para instalar o <a href="https://lineageos.org/">LineageOS</a> nos handhelds da <strong>AYN</strong>: que modelos têm versão oficial, o que precisas de preparar e os passos, por ordem. Não substitui o wiki do LineageOS. Antes de instalares, abre também o guia oficial do teu modelo (está ligado na tabela).</p>
+        <p class="nota">📅 Confirmado a <strong>29 de dezembro de 2026</strong> no wiki e nas transferências oficiais do LineageOS. Os passos seguem os guias oficiais e ainda não foram testados num aparelho. <span class="verificar">verificar</span></p>
 
-      <div class="nota">
-        <strong>Exemplo:</strong> os tópicos, utilizadores, respostas e contagens são fictícios e servem para mostrar o formato.
+        <!-- ================= MODELOS SUPORTADOS ================= -->
+        <h2 id="modelos">🎮 Modelos suportados</h2>
+        <!-- Cada linha <tr> é um aparelho -->
+        <div class="tabela">
+          <table>
+            <thead>
+              <tr><th>Aparelho</th><th>Código (guia)</th><th>Android de origem</th><th>Lineage OS</th><th>Build vista</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Odin 2</td><td><a href="https://wiki.lineageos.org/devices/odin2/install/"><code>odin2</code></a></td><td>13</td><td>24.0</td><td>24/12</td></tr>
+              <tr><td>Odin 2 Mini</td><td><a href="https://wiki.lineageos.org/devices/odin2mini/install/"><code>odin2mini</code></a></td><td>13</td><td>24.0</td><td>26/12</td></tr>
+              <tr><td>Odin 2 Portal</td><td><a href="https://wiki.lineageos.org/devices/odin2portal/install/"><code>odin2portal</code></a></td><td>13</td><td>24.0</td><td>28/12</td></tr>
+              <tr><td>Thor (menos o Lite)</td><td><a href="https://wiki.lineageos.org/devices/odin2thor/install/"><code>odin2thor</code></a></td><td>13</td><td>24.0</td><td>28/12</td></tr>
+              <tr><td>Odin 3</td><td><a href="https://wiki.lineageos.org/devices/odin3/install/"><code>odin3</code></a></td><td>15</td><td>24.0</td><td>26/12</td></tr>
+              <tr><td>Odin 3 Portal</td><td><a href="https://wiki.lineageos.org/devices/odin3portal/install/"><code>odin3portal</code></a></td><td>15</td><td>24.0</td><td>25/12</td></tr>
+              <tr><td>Odin original (M0)</td><td><a href="https://wiki.lineageos.org/devices/odin_m0/install/"><code>odin_m0</code></a></td><td>não indicado</td><td>22.2</td><td>27/12</td></tr>
+              <tr><td>Odin original (M2)</td><td><a href="https://wiki.lineageos.org/devices/odin_m2/install/"><code>odin_m2</code></a></td><td>não indicado</td><td>22.2</td><td>24/12</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>O LineageOS 24.0 é baseado no Android 17 e o 22.2 no Android 15. «Build vista» é a data da build mais recente a 29/12/2026; são <em>nightly</em> (saem novas com frequência), por isso descarrega sempre a última.</p>
+        <blockquote>
+          <p><strong>Ficam de fora:</strong> o <strong>Thor Lite</strong> (usa um Snapdragon 865; a versão <code>odin2thor</code> é para o QCS8550) e o <strong>Loki</strong> (é um PC com Windows, não um aparelho Android).</p>
+        </blockquote>
+
+        <!-- ================= ANTES DE COMEÇAR ================= -->
+        <h2 id="antes">🧰 Antes de começar</h2>
+
+        <h3>O que precisas</h3>
+        <ul>
+          <li>Um computador (Windows, macOS ou Linux) com <code>adb</code> e <code>fastboot</code>. Vê <a href="https://wiki.lineageos.org/adb_fastboot_guide.html">como instalar</a> ou descarrega as <em>platform-tools</em> da Google: <a href="https://dl.google.com/android/repository/platform-tools-latest-windows.zip">Windows</a> ou <a href="https://dl.google.com/android/repository/platform-tools-latest-linux.zip">Linux</a>. No macOS: <code>brew install --cask android-platform-tools</code>.</li>
+          <li>No Windows, os <a href="https://developer.android.com/studio/run/win-usb">controladores USB</a>.</li>
+          <li>Um bom cabo USB e o aparelho com a bateria carregada.</li>
+        </ul>
+
+        <h3>No aparelho, ainda com o sistema de origem</h3>
+        <ol>
+          <li>Confirma que o teu modelo é <strong>exatamente</strong> o do guia oficial. Depois, arranca o sistema da AYN pelo menos uma vez e vê se está tudo a funcionar.</li>
+          <li>Vê a versão do Android nas definições, em <em>Acerca</em>. Tem de ser a da tabela: <strong>Android 13</strong> na família Odin 2 (incluindo o Thor) e <strong>Android 15</strong> na família Odin 3. Se estiver acima ou abaixo, tens de subir ou descer de versão primeiro. O wiki não explica como; usa só ficheiros oficiais da AYN para o teu modelo. <span class="verificar">verificar onde os obter</span></li>
+          <li><strong>Copia tudo o que queres guardar</strong> (saves, ROMs, capturas) para o computador. A instalação apaga o armazenamento interno.</li>
+          <li><strong>Remove todas as contas Google</strong>, para não ficares preso na proteção contra reposição de fábrica.</li>
+          <li>Ativa a <em>depuração USB</em>: em <em>Acerca</em>, toca 7 vezes em <em>Número de compilação</em>; depois, em <em>Opções de programador</em>, liga <em>Depuração USB</em>.</li>
+          <li>Liga o cabo, aceita o pedido de autorização no aparelho e confirma no computador que ele aparece:
+            <pre><code>adb devices</code></pre>
+          </li>
+        </ol>
+
+        <h3>Ficheiros a descarregar</h3>
+        <p>Tudo em <code>https://download.lineageos.org/devices/NOMEDECODIGO/builds</code> (por exemplo, <a href="https://download.lineageos.org/devices/odin2/builds">o do Odin 2</a>). Põe os ficheiros todos na mesma pasta e abre o terminal nessa pasta.</p>
+        <div class="tabela">
+          <table>
+            <thead>
+              <tr><th>Família</th><th>Ficheiros</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Odin 2, Thor, Odin 3</td><td><code>boot.img</code> <code>dtbo.img</code> <code>vbmeta.img</code> <code>vendor_boot.img</code> <code>recovery.img</code> e o ZIP do LineageOS 24.0</td></tr>
+              <tr><td>Odin original (M0 / M2)</td><td><code>dtbo.img</code> <code>boot.img</code> e o ZIP do LineageOS 22.2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="nota">A página de transferências mostra outros ficheiros; os guias dizem para os ignorar.</p>
+
+        <!-- ================= AVISOS ================= -->
+        <h2 id="avisos">⚠️ Avisos</h2>
+        <blockquote class="aviso">
+          <ul>
+            <li><strong>Se um passo falhar, pára.</strong> Não continues «a ver se dá».</li>
+            <li><strong>Faz cópia de segurança.</strong> O <em>Format data</em> apaga tudo o que está no armazenamento interno. Por precaução, tira também o cartão microSD.</li>
+            <li><strong>Sem garantia:</strong> o LineageOS é fornecido tal como está e instalas por tua conta e risco.</li>
+            <li><strong>Garantia da AYN:</strong> pergunta à marca se instalar outro sistema a afeta. <span class="verificar">verificar</span></li>
+            <li><strong>Nunca uses imagens de um modelo noutro.</strong></li>
+            <li><strong>Bootloader:</strong> os guias de instalação oficiais destes modelos <strong>não têm um passo de desbloqueio</strong>. Não acrescentes comandos que não estejam no guia do teu modelo. E não tentes voltar a bloquear o bootloader: o <a href="https://wiki.lineageos.org/faq#canshould-i-relock-my-bootloader">wiki avisa</a> que o aparelho pode ficar inutilizado.</li>
+          </ul>
+        </blockquote>
+
+        <!-- ================= INSTALAÇÃO: ODIN 2, THOR, ODIN 3 ================= -->
+        <h2 id="instalar">🛠️ Instalar no Odin 2, Thor e Odin 3 (LineageOS 24.0)</h2>
+        <p>Os passos são os mesmos para os seis modelos; só mudam os ficheiros.</p>
+        <ol>
+          <li>Desliga o aparelho e entra no <em>bootloader</em>: carrega sem largar em <strong>Volume − + Power</strong>. Confirma que o computador o vê:
+            <pre><code>fastboot devices</code></pre>
+          </li>
+          <li>Grava as partições adicionais:
+            <pre><code>fastboot flash boot boot.img
+fastboot flash dtbo dtbo.img
+fastboot flash vbmeta vbmeta.img
+fastboot flash vendor_boot vendor_boot.img</code></pre>
+          </li>
+          <li>Reinicia o bootloader:
+            <pre><code>fastboot reboot bootloader</code></pre>
+          </li>
+          <li>Grava o <strong>Lineage Recovery</strong>:
+            <pre><code>fastboot flash recovery recovery.img</code></pre>
+          </li>
+          <li>No menu do bootloader, escolhe <strong>Recovery</strong> (os botões de volume mudam de opção, o Power confirma). Tem de aparecer o logótipo do LineageOS; se não aparecer, entraste no recovery errado: volta ao passo 1.</li>
+          <li>No recovery, escolhe <strong>Factory Reset → Format data / factory reset</strong> e confirma. <strong>Isto apaga tudo.</strong> Depois volta ao menu principal.</li>
+          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e, no computador, envia o ZIP (troca pelo nome do teu ficheiro):
+            <pre><code>adb -d sideload lineage-24.0-AAAAMMDD-nightly-NOMEDECODIGO-signed.zip</code></pre>
+          </li>
+          <li><strong>Não reinicies já</strong> se quiseres Google Apps (ver abaixo).</li>
+          <li>Para terminar, toca na seta para voltar e escolhe <strong>Reboot system now</strong>. O primeiro arranque pode demorar até cerca de 15 minutos.</li>
+        </ol>
+
+        <!-- ================= INSTALAÇÃO: ODIN ORIGINAL ================= -->
+        <h2 id="odin-original">🕹️ Instalar no Odin original (LineageOS 22.2)</h2>
+        <p>Primeiro, descobre a tua revisão. No bootloader, olha para a orientação do texto verde grande <strong>START</strong>: virado para a <strong>esquerda</strong> é <code>odin_m0</code>, para a <strong>direita</strong> é <code>odin_m2</code>.</p>
+        <p>⚠️ Aqui os comandos são <strong>diferentes</strong>: só se grava o <code>dtbo</code>, e o recovery é o ficheiro <code>boot.img</code>.</p>
+        <ol>
+          <li>Com o aparelho desligado, entra no bootloader com <strong>Volume − + Power</strong> e grava:
+            <pre><code>fastboot flash dtbo dtbo.img
+fastboot reboot bootloader
+fastboot flash boot boot.img</code></pre>
+          </li>
+          <li>Segue os passos 5 a 9 da secção anterior, com o ZIP do LineageOS 22.2:
+            <pre><code>adb -d sideload lineage-22.2-AAAAMMDD-nightly-NOMEDECODIGO-signed.zip</code></pre>
+          </li>
+        </ol>
+
+        <!-- ================= GOOGLE APPS ================= -->
+        <h2 id="google">📦 Google Apps (opcional)</h2>
+        <p>O LineageOS não traz a Play Store. Se a quiseres, instala o pacote <strong>antes do primeiro arranque</strong>:</p>
+        <ol>
+          <li>Descarrega o <strong>MindTheGapps ARM64</strong> da versão certa: <a href="https://github.com/MindTheGapps/17.0.0-arm64/releases/latest">17.0.0 para o LineageOS 24.0</a> ou <a href="https://github.com/MindTheGapps/15.0.0-arm64/releases/latest">15.0.0 para o 22.2</a>.</li>
+          <li>Se, depois do sideload do LineageOS, o recovery perguntar se queres reiniciar para instalar <em>add-ons</em>, escolhe <strong>Yes</strong>.</li>
+          <li>Escolhe <strong>Apply update → Apply from ADB</strong> e envia o pacote:
+            <pre><code>adb -d sideload MindTheGapps.zip</code></pre>
+          </li>
+          <li>Se aparecer <em>Signature verification failed</em>, escolhe <strong>Yes</strong>. É normal nos add-ons (no ZIP do LineageOS <strong>não</strong> é).</li>
+        </ol>
+        <p>Se já arrancaste sem elas, tens de fazer <em>factory reset</em> antes de as instalar. Em alternativa, há o <a href="https://wiki.lineageos.org/microg/">microG</a>, de código aberto.</p>
+
+        <!-- ================= DEPOIS DE INSTALAR ================= -->
+        <h2 id="depois">✅ Depois de instalar</h2>
+        <ul>
+          <li>Testa comandos, sticks, ecrã (no Thor, os dois), som, Wi-Fi, Bluetooth e ventoinha.</li>
+          <li><strong>Atualizações:</strong> em <em>Definições → Sistema → Atualizador</em> (<em>Settings → System → Updater</em>). É o método recomendado e mantém as Google Apps.</li>
+          <li>Repõe os teus saves e volta a instalar os emuladores e jogos.</li>
+          <li>Apps que verificam a integridade do dispositivo (por exemplo, algumas de banco) <a href="https://wiki.lineageos.org/quirks/snet/">não vão funcionar</a>.</li>
+          <li>Não removas apps de sistema. O projeto também não dá suporte a <em>root</em>.</li>
+        </ul>
+
+        <!-- ================= PERGUNTAS FREQUENTES =================
+             Cada pergunta é um bloco <details> ... </details>.
+             Copia um bloco inteiro para acrescentar outra. -->
+        <h2 id="faq">❓ Perguntas frequentes</h2>
+
+        <details>
+          <summary>Tenho de desbloquear o bootloader?</summary>
+          <p>Os guias de instalação oficiais dos oito modelos da tabela não incluem esse passo (verificado a 29/12/2026). Se o <code>fastboot</code> recusar gravar, pára e confirma no guia do teu modelo ou pergunta à comunidade.</p>
+        </details>
+
+        <details>
+          <summary>O meu aparelho não aparece em <code>adb devices</code></summary>
+          <p>Confirma que a depuração USB está ligada, aceita a pergunta no ecrã do aparelho e experimenta outro cabo ou porta. No Windows, confirma os controladores no Gestor de Dispositivos.</p>
+        </details>
+
+        <details>
+          <summary>O <code>fastboot</code> diz <em>No such file or directory</em></summary>
+          <p>Não está a encontrar o ficheiro. Abre o terminal na pasta certa, escreve o caminho completo ou arrasta o ficheiro para a janela do terminal.</p>
+        </details>
+
+        <details>
+          <summary>O sideload parou nos 47%. Estragou?</summary>
+          <p>Segundo o wiki, não necessariamente: às vezes termina em 47% com <em>Success</em> ou <em>No error</em> e está tudo bem. Vê o que diz o ecrã do aparelho.</p>
+        </details>
+
+        <details>
+          <summary>Posso voltar ao sistema da AYN?</summary>
+          <p>O wiki do LineageOS não explica o regresso. Vais precisar das imagens oficiais da AYN para o teu modelo. Confirma que existem <strong>antes</strong> de instalares. <span class="verificar">verificar</span></p>
+        </details>
+
+        <details>
+          <summary>Fico sem os perfis de desempenho e de ventoinha da AYN?</summary>
+          <p>O software próprio da AYN não vem com o LineageOS. Falta confirmar o que há de equivalente em cada modelo. <span class="verificar">verificar</span></p>
+        </details>
+
+        <!-- ================= FONTES ================= -->
+        <h2 id="fontes">🔗 Fontes</h2>
+        <ul>
+          <li><a href="https://wiki.lineageos.org/devices/#ayn">Wiki do LineageOS: aparelhos AYN</a> (os guias de instalação estão ligados na tabela)</li>
+          <li><a href="https://download.lineageos.org/">Transferências oficiais do LineageOS</a></li>
+          <li><a href="https://wiki.lineageos.org/gapps/">Google Apps</a> · <a href="https://wiki.lineageos.org/devices/odin2/update/">Atualizar</a> · <a href="https://wiki.lineageos.org/quirks/snet/">Integridade do dispositivo</a></li>
+          <li><a href="https://www.ayntec.com/products/ayn-thor">Loja da AYN: Thor</a> (chip do Thor Lite)</li>
+        </ul>
+        <p>Boa instalação! 🚀</p>
+
       </div>
+      <!-- =============================================================
+           FIM do guia (não apagues o </div> aqui em cima)
+           ============================================================= -->
 
-      <div class="filtros" aria-hidden="true">
-        <span class="ativo">Recentes</span><span>Novos</span><span>Não lidos</span><span>Top</span>
-      </div>
+      <footer class="post-acoes">
+        <button type="button" id="partilhar" hidden>🔗 Copiar ligação</button>
+      </footer>
+    </article>
 
-      <div class="cartao">
-        <table class="topicos">
-          <thead>
-            <tr><th>Tópico</th><th class="col-cat">Categoria</th><th class="num">Respostas</th><th class="num">Vistas</th><th class="num">Atividade</th></tr>
-          </thead>
-          <tbody id="lista-topicos">
-
-            <!-- ===== TÓPICO FIXADO (tem página própria) ===== -->
-            <tr data-cat="handhelds">
-              <td class="principal">
-                📌 <a class="titulo" href="t/lineageos-ayn/index.html">Handhelds dedicados à instalação de LineageOS em aparelhos AYN</a>
-                <div class="resumo">Que aparelhos AYN têm LineageOS oficial, o que envolve instalar e o que confirmar antes.</div>
-                <span class="cat c-handhelds cat-movel">Handhelds</span> <span class="tag">ayn</span> <span class="tag">lineageos</span> <span class="tag">guia</span>
-              </td>
-              <td class="col-cat"><span class="cat c-handhelds">Handhelds</span></td>
-              <td class="num" data-label="Respostas">5</td>
-              <td class="num" data-label="Vistas">248</td>
-              <td class="num" data-label="Atividade">2 h</td>
-            </tr>
-
-            <!-- ===== TÓPICOS DE EXEMPLO (copia um <tr> para acrescentar outro) ===== -->
-            <tr data-cat="duvidas">
-              <td class="principal">
-                <span class="titulo" title="Tópico de exemplo, ainda sem página">AYN Thor: como tirar partido do segundo ecrã?</span>
-                <div class="resumo">Exemplo — à espera de quem queira escrever o texto.</div>
-                <span class="cat c-duvidas cat-movel">Dúvidas</span> <span class="tag">thor</span> <span class="tag">exemplo</span>
-              </td>
-              <td class="col-cat"><span class="cat c-duvidas">Dúvidas</span></td>
-              <td class="num" data-label="Respostas">3</td>
-              <td class="num" data-label="Vistas">97</td>
-              <td class="num" data-label="Atividade">5 h</td>
-            </tr>
-            <tr data-cat="lineage">
-              <td class="principal">
-                <span class="titulo" title="Tópico de exemplo, ainda sem página">Cópias de segurança dos saves antes de instalar</span>
-                <div class="resumo">Exemplo — o que copiar para o PC antes de formatar o aparelho.</div>
-                <span class="cat c-lineage cat-movel">LineageOS</span> <span class="tag">backups</span> <span class="tag">exemplo</span>
-              </td>
-              <td class="col-cat"><span class="cat c-lineage">LineageOS</span></td>
-              <td class="num" data-label="Respostas">8</td>
-              <td class="num" data-label="Vistas">164</td>
-              <td class="num" data-label="Atividade">1 d</td>
-            </tr>
-            <tr data-cat="lineage">
-              <td class="principal">
-                <span class="titulo" title="Tópico de exemplo, ainda sem página">Google Apps ou microG num handheld?</span>
-                <div class="resumo">Exemplo — prós e contras de cada opção.</div>
-                <span class="cat c-lineage cat-movel">LineageOS</span> <span class="tag">gapps</span> <span class="tag">microg</span> <span class="tag">exemplo</span>
-              </td>
-              <td class="col-cat"><span class="cat c-lineage">LineageOS</span></td>
-              <td class="num" data-label="Respostas">12</td>
-              <td class="num" data-label="Vistas">301</td>
-              <td class="num" data-label="Atividade">2 d</td>
-            </tr>
-            <tr data-cat="geral">
-              <td class="principal">
-                <span class="titulo" title="Tópico de exemplo, ainda sem página">Apresenta-te: que handheld usas? 🎮</span>
-                <div class="resumo">Exemplo — tópico de boas-vindas da comunidade.</div>
-                <span class="cat c-geral cat-movel">Geral</span> <span class="tag">exemplo</span>
-              </td>
-              <td class="col-cat"><span class="cat c-geral">Geral</span></td>
-              <td class="num" data-label="Respostas">6</td>
-              <td class="num" data-label="Vistas">112</td>
-              <td class="num" data-label="Atividade">4 d</td>
-            </tr>
-          </tbody>
-        </table>
-        <div class="sem-resultados" id="sem-resultados" hidden>Nenhum tópico encontrado.</div>
-      </div>
-
-      <!-- ===== SOBRE: edita aqui ===== -->
-      <section class="boas-vindas cartao" id="sobre" style="margin-top:16px">
-        <h2 style="margin-top:0">Sobre esta página</h2>
-        <p>Um site estático (HTML, CSS e um pouco de JavaScript) com o aspeto de um fórum Discourse. Não há contas, servidor nem base de dados: para mudar o conteúdo, edita os ficheiros.</p>
-      </section>
-    </main>
+    <aside class="cronologia" aria-hidden="true">
+      <div><span><b>1 / 1</b>29 dez 2026</span></div>
+    </aside>
   </div>
 
   <footer class="rodape">
-    Página de exemplo, estática e sem rastreadores. Não é afiliada à AYN nem ao projeto LineageOS.<br>
-    ✏️ Edita aqui: o texto está diretamente no HTML — vê o <code>README.md</code>.
+    Não é afiliado à AYN nem ao projeto LineageOS.<br>
+    <a href="https://github.com/DarkevilPT/darkevilpt.github.io/blob/main/index.html">Editar no GitHub</a>
   </footer>
-  <script src="assets/app.js"></script>
+</main>
+
+<script src="assets/app.js"></script>
 </body>
 </html>

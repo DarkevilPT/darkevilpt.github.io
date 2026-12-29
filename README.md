@@ -1,21 +1,69 @@
-# Handhelds dedicados à instalação de LineageOS em aparelhos AYN
+# Guia: instalar LineageOS em handhelds AYN
 
-Página pessoal estática com o aspeto de um fórum Discourse. Não precisa de compilação nem de dependências: abre o `index.html` no navegador.
+Uma única página, com o aspeto da primeira publicação de um tópico Discourse: <https://darkevilpt.github.io/>
+
+Não há nada para compilar nem instalar. Guardas uma alteração no ramo `main` e, um ou dois minutos depois, o site está atualizado.
 
 | Ficheiro | O que é |
 | --- | --- |
-| `index.html` | Página inicial (categorias e lista de tópicos) |
-| `t/lineageos-ayn/index.html` | O tópico, com a publicação original e 5 respostas |
-| `assets/style.css` | Aspeto e cores |
-| `assets/app.js` | Tema, gostos, filtros, cronologia, botões |
+| `index.html` | A página inteira: título e texto do guia |
+| `assets/style.css` | Cores e aspeto |
+| `assets/app.js` | Botões «Copiar» e «Copiar ligação» |
 | `.nojekyll` | Diz ao GitHub Pages para servir os ficheiros tal como estão |
 
-## Editar
+## Editar o texto
 
-**Texto e respostas.** Abre o ficheiro HTML num editor (ou no próprio GitHub, com o ícone do lápis). Cada publicação começa com um comentário `POST #n — utilizador (edita aqui)`; o texto está dentro de `<div class="cooked">`. Para acrescentar uma resposta, copia um bloco inteiro, do comentário até `</article>`, cola-o antes de `<div class="fim">` e muda o `id="post-7"`, o `href="#post-7"`, o número `#7`, o `data-para` do botão «Responder», o avatar, o nome, a data e o texto. Atualiza também o número de respostas na lista do `index.html` e na caixa de resumo da publicação #1, e o `1 / 6` e a data final da cronologia. As datas («há 3 dias») são texto fixo, não se atualizam sozinhas. Os tópicos marcados «exemplo» na página inicial não têm página: para criares uma, copia a pasta `t/lineageos-ayn` e liga o título na respetiva linha `<tr>`.
+**No GitHub (o mais simples):**
 
-**Cores e publicação.** As cores estão todas no início de `assets/style.css`, no formato `light-dark(tema claro, tema escuro)`; as cores das categorias são as linhas `.c-handhelds`, `.c-lineage`, etc. Para publicar, cria no GitHub um repositório público chamado exatamente `DarkevilPT.github.io`, carrega para a raiz o conteúdo desta pasta (*Add file → Upload files*, arrastando ficheiros e pastas; confirma que o `.nojekyll` foi, porque alguns exploradores de ficheiros o escondem), e em *Settings → Pages* escolhe *Deploy from a branch*, ramo `main`, pasta `/ (root)`. Passado um ou dois minutos fica em <https://darkevilpt.github.io/>.
+1. Entra na tua conta `DarkevilPT` e abre [`index.html`](https://github.com/DarkevilPT/darkevilpt.github.io/blob/main/index.html).
+2. Carrega no ícone do lápis (*Edit this file*).
+3. Procura `EDITA AQUI`. O guia vai daí até ao comentário `FIM do guia`.
+4. *Commit changes…* → confirma no ramo `main`.
 
-## Antes de tornar público
+**No github.dev (editor completo no navegador):** abre o repositório e carrega na tecla `.`, ou vai a <https://github.dev/DarkevilPT/darkevilpt.github.io>. Edita, e no painel *Source Control* escreve uma mensagem e faz *Commit & Push*.
 
-Os utilizadores `marta_s`, `rui.c` e `ines_m`, as respostas, as contagens e a sondagem são inventados. Mantém o aviso «Exemplo» enquanto lá estiverem, ou apaga-os. A informação técnica foi confirmada a 29 de dezembro de 2026 e muda com o tempo.
+Só a tua conta (e quem convidares como colaborador) pode gravar no repositório. A ligação «Editar no GitHub» no rodapé é visível para todos, mas os outros só conseguem propor alterações num *fork*, que tu aceitas ou não.
+
+## Como o guia está organizado
+
+Cada secção começa com um comentário como `<!-- ===== AVISOS ===== -->`. Os comentários não aparecem na página.
+
+| Para fazer | Escreve |
+| --- | --- |
+| Parágrafo | `<p>Texto</p>` |
+| Título de secção | `<h2>🎯 Título</h2>` |
+| Subtítulo | `<h3>Subtítulo</h3>` |
+| Negrito / itálico | `<strong>…</strong>` / `<em>…</em>` |
+| Ligação | `<a href="https://…">texto</a>` |
+| Lista numerada / com pontos | `<ol><li>…</li></ol>` / `<ul><li>…</li></ul>` |
+| Comando | `<pre><code>adb devices</code></pre>` |
+| Citação / aviso amarelo | `<blockquote>…</blockquote>` / `<blockquote class="aviso">…</blockquote>` |
+| Caixa que abre e fecha | `<details><summary>Pergunta</summary><p>Resposta</p></details>` |
+| Etiqueta «verificar» | `<span class="verificar">verificar</span>` |
+| Imagem | `<p><img src="assets/foto.jpg" alt="descrição" style="max-width:100%"></p>` |
+
+**Acrescentar uma secção:** escolhe o sítio entre duas secções e cola:
+
+```html
+<!-- ================= NOVA SECÇÃO ================= -->
+<h2>🆕 Título</h2>
+<p>Texto.</p>
+```
+
+**Comandos:** o que está dentro de `<pre><code>` aparece exatamente como o escreves, por isso não indentes as linhas seguintes. Os sinais `<` e `>` escrevem-se `&lt;` e `&gt;`.
+
+**Data:** está no cabeçalho da publicação e na cronologia (procura `29 dez 2026`), e a frase «Confirmado a…» está na introdução.
+
+**A tua fotografia no avatar:** troca `<div class="avatar" aria-hidden="true">D</div>` por `<img class="avatar" src="https://avatars.githubusercontent.com/u/3583885?v=4" alt="">`.
+
+## Mudar as cores
+
+Abre `assets/style.css`. As cores estão todas no início, com um comentário em cada uma. Por exemplo, `--ligacao` é a cor das ligações e `--fundo` a do fundo da página.
+
+## Ver antes de publicar
+
+Descarrega a pasta e abre o `index.html` no navegador.
+
+## Antes de divulgar
+
+Procura na página as etiquetas **VERIFICAR**: são pontos que não foi possível confirmar, incluindo o facto de os passos ainda não terem sido testados num aparelho. As versões do LineageOS mudam; confirma no wiki antes de atualizar a data.
